@@ -2,7 +2,7 @@
 
 Security researcher hunting vulnerabilities in WordPress plugins and open-source web apps (PHP, Laravel, Django). Coordinated disclosure through Wordfence, Patchstack, VulnCheck, GitHub Security Advisories and HackerOne.
 
-![Published CVEs](https://img.shields.io/badge/Published%20CVEs-9-c0392b?style=flat-square) ![Advisories](https://img.shields.io/badge/Advisories-9-8e44ad?style=flat-square) ![In disclosure](https://img.shields.io/badge/In%20disclosure-12-7f8c8d?style=flat-square) [![HackerOne](https://img.shields.io/badge/HackerOne-Milestone%20Level%201-494649?style=flat-square)](https://hackerone.com/dexx-tech) [![HackerOne](https://img.shields.io/badge/HackerOne-Milestone%20Level%202-494649?style=flat-square)](https://hackerone.com/dexx-tech) [![HackerOne](https://img.shields.io/badge/HackerOne-Milestone%20Level%203-494649?style=flat-square)](https://hackerone.com/dexx-tech)
+![Published CVEs](https://img.shields.io/badge/Published%20CVEs-9-c0392b?style=flat-square) ![In disclosure](https://img.shields.io/badge/In%20disclosure-12-7f8c8d?style=flat-square) [![HackerOne](https://img.shields.io/badge/HackerOne-Milestone%20Level%201-494649?style=flat-square)](https://hackerone.com/dexx-tech) [![HackerOne](https://img.shields.io/badge/HackerOne-Milestone%20Level%202-494649?style=flat-square)](https://hackerone.com/dexx-tech) [![HackerOne](https://img.shields.io/badge/HackerOne-Milestone%20Level%203-494649?style=flat-square)](https://hackerone.com/dexx-tech)
 
 **Find me on:** [HackerOne](https://hackerone.com/dexx-tech) · [Patchstack](https://patchstack.com/database/researchers/624003fb-5f41-43f3-b5fa-c26032e482e4) · [LinkedIn](https://www.linkedin.com/in/shon-bida)
 
